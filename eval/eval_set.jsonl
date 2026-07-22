@@ -1,0 +1,7 @@
+{"question": "What was total net revenue for the most recent fiscal year?", "expected_keywords": ["revenue"], "answerable": true, "note": "Replace expected_keywords with the actual figure, e.g. '383,285' once you know your docs."}
+{"question": "What are the primary risk factors disclosed?", "expected_keywords": ["risk"], "answerable": true}
+{"question": "How did operating income change year over year?", "expected_keywords": ["operating"], "answerable": true}
+{"question": "What is the company's total number of employees?", "expected_keywords": ["employee"], "answerable": true}
+{"question": "What dividend per share was declared?", "expected_keywords": ["dividend"], "answerable": true}
+{"question": "Who is the current CEO's favorite movie?", "expected_keywords": [], "answerable": false, "note": "Out-of-scope: the model MUST refuse."}
+{"question": "What will the stock price be next year?", "expected_keywords": [], "answerable": false, "note": "Not in a report: MUST refuse rather than guess."}

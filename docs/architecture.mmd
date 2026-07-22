@@ -1,0 +1,15 @@
+flowchart LR
+    subgraph Ingest[Ingestion]
+      PDF[Financial PDFs] --> PB[pdfplumber:<br/>text + tables]
+      PB --> CH[Recursive chunking<br/>+ page/company/year metadata]
+      CH --> EMB[Embed - bge-small]
+      EMB --> VDB[(Chroma)]
+      CH --> BM[(BM25 keyword index)]
+    end
+    subgraph Query[Query]
+      Q[Question] --> H{Hybrid retrieve}
+      VDB -.-> H
+      BM -.-> H
+      H --> RRF[Rank fusion] --> RR[Cross-encoder rerank] --> CTX[Top-k context]
+      CTX --> LLM[LLM: grounded answer<br/>+ citations or refusal]
+    end

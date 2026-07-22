@@ -1,0 +1,21 @@
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Secrets / local config
+.env
+
+# Generated index + parsed chunks (regenerable via `python -m src.pipeline --build`)
+.store/
+
+# Source financial PDFs (large; users add their own - see data/README.md)
+data/*.pdf
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+
+# Keep: .env.example, .streamlit/config.toml, docs/ (incl. demo.gif), source, eval

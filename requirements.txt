@@ -1,0 +1,13 @@
+# Financial Report Analyst (RAG) - free & open-source, CPU-friendly.
+# Install:  pip install -r requirements.txt
+
+sentence-transformers>=3.0.0   # embeddings (bge-small) + cross-encoder reranker
+chromadb>=0.5.0                # persistent local vector store
+pdfplumber>=0.11.0             # extract text AND tables from financial PDFs
+rank-bm25>=0.2.2               # keyword search for hybrid retrieval
+ollama>=0.3.0                  # local LLM client (default backend)
+streamlit>=1.36.0             # demo UI
+truststore>=0.9.0             # use OS trust store (fixes corporate SSL for model downloads)
+
+# Optional fallback LLM (free hosted API):
+# groq>=0.11.0
